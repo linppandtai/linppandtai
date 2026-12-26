@@ -4,4 +4,4 @@
 
 竟然有人观看我的简介。
 
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="./banner_snow.png" alt="白天雪山背景" width="88%"></p>
+<p><img src="./banner_snow.png" alt="白天雪山背景" width="100%"></p>
